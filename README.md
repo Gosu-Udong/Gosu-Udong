@@ -1,36 +1,6 @@
-## Hi there 👋
+# 이유동
 
-# 안녕하세요, 이유동입니다 👋
+경영학 전공이며, AI·데이터사이언스 석사 과정 진학을 준비하고 있습니다.
+AI 모델과 데이터 분석·통계에 관심이 있고, 지금은 수학과 Python을 공부하고 있습니다.
 
-## 🎯 About
-
-[본인 학교] [학과] 4학년 / 데이터·AI 대학원 진학 준비 중
-KAIST 김재철AI대학원 SAIL Lab 석사 과정 지원 예정 (2027 가을학기)
-
-## 🔍 Research Interests
-
-- **Explainable AI (XAI)**: 딥러닝 모델의 내부 의사결정 해석
-- **Trustworthy AI**: 모델 robustness와 신뢰성
-- **응용**: 한국어 NLP의 LLM 해석가능성, 의료 AI 신뢰성
-
-## 📚 Pinned Projects
-
-| Repo | Description |
-|---|---|
-| [ml-from-scratch](https://github.com/Gosu-Udong/ml-from-scratch) | Classical ML from scratch with numpy + math derivations |
-| [xai-toolbox-comparison](https://github.com/Gosu-Udong/xai-toolbox-comparison) | SHAP/LIME/IG/Grad-CAM 4종 비교 |
-| [sail-paper-reproduction](https://github.com/Gosu-Udong/sail-paper-reproduction) | KAIST SAIL Lab 논문 재현 |
-| [math-for-ml](https://github.com/Gosu-Udong/math-for-ml) | 학부 수학 → ML 매핑 (선대·확통·미적분) |
-| [korean-nlp-xai-end2end](https://github.com/Gosu-Udong/korean-nlp-xai-end2end) | Korean NLP project — interpretability + trustworthiness |
-
-## 🛠 Skills
-
-- **Languages**: Python
-- **ML/DL**: PyTorch, scikit-learn, XGBoost, LightGBM
-- **XAI Tools**: Captum, SHAP, LIME
-- **Tools**: Git, Linux, WandB
-
-## 📫 Contact
-
-- Email: [본인 이메일]
-- Blog: [Velog 링크]
+이메일: dbehd8915@gmail.com
